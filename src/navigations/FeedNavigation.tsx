@@ -1,15 +1,13 @@
-import {createStackNavigator} from '@react-navigation/stack';
-import FeedListScreen from '@/screens/feed/FeedListScreen';
+import DrawerButton from '@/components/common/DrawerButton';
+import {colors} from '@/constants/colors';
+import EditLocationScreen from '@/screens/feed/EditLocationScreen';
 import FeedDetailScreen from '@/screens/feed/FeedDetailScreen';
 import FeedFavoriteScreen from '@/screens/feed/FeedFavoriteScreen';
-import EditLocationScreen from '@/screens/feed/EditLocationScreen';
-import {colors} from '@/constants/colors';
-import DrawerButton from '@/components/common/DrawerButton';
+import FeedListScreen from '@/screens/feed/FeedListScreen';
 import ImageZoomScreen from '@/screens/feed/ImageZoomScreen';
-import {Pressable} from 'react-native';
 import Ionicons from '@react-native-vector-icons/ionicons';
-import {NavigationProp, useNavigation} from '@react-navigation/native';
-import {FeedStackParamList} from '@/types/navigation';
+import {createStackNavigator} from '@react-navigation/stack';
+import {Pressable} from 'react-native';
 
 export const FeedStack = createStackNavigator({
   screenOptions: {
